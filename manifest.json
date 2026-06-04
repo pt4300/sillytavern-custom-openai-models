@@ -1,0 +1,11 @@
+{
+  "display_name": "Custom OpenAI-Compatible Models",
+  "loading_order": 101,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Codex",
+  "version": "1.0.0",
+  "homePage": "https://github.com/Quirlune/Vertex-Custom-Models"
+}
